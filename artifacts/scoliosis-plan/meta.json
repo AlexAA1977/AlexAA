@@ -1,0 +1,289 @@
+{
+  "bird-dog": {
+    "name": "Bird dog",
+    "name_ru": null,
+    "file": "gifs/bird-dog.gif",
+    "instructions": [
+      "Bird dog from hands and knees.",
+      "Lift the near right ARM forward and the far left LEG backward to horizontal; supporting far left HAND and near right KNEE stay grounded.",
+      "Spine stays neutral, hips level.",
+      "Both extended limbs are opposite sides, never same-side.",
+      "Show one controlled side only; no switching sides needed."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/bird-dog/",
+    "id": "trainai-bird-dog"
+  },
+  "side-plank": {
+    "name": "Side plank",
+    "name_ru": null,
+    "file": "gifs/side-plank.gif",
+    "instructions": [
+      "Lie on one side supported on the lower forearm, elbow under shoulder, legs straight and stacked.",
+      "Raise hips until head, torso, hips and ankles form a straight line.",
+      "Hold, then lower hips.",
+      "Top hand rests on hip; no arm waving or leg lifting."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/side-plank/",
+    "id": "trainai-side-plank"
+  },
+  "hip-hinge": {
+    "name": "Bodyweight hip hinge",
+    "name_ru": null,
+    "file": "gifs/hip-hinge.gif",
+    "instructions": [
+      "Bodyweight hip hinge.",
+      "Stand with feet hip-width, knees softly bent and hands resting on hips.",
+      "Push the hips backward while the straight neutral torso tilts forward to around 45–60 degrees from vertical; return upright by bringing the hips forward.",
+      "Shins stay nearly vertical, spine neutral, neck aligned; this is a hinge rather than a deep knee squat.",
+      "Shoes stay planted and identical."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/bodyweight-hip-hinge/",
+    "id": "trainai-bodyweight-hip-hinge"
+  },
+  "face-pull": {
+    "name": "Band face pull",
+    "name_ru": null,
+    "file": "gifs/face-pull.gif",
+    "instructions": [
+      "Stand facing a fixed small anchor at eye level, hold two ends of an orange band with arms forward.",
+      "Pull toward sides of face while elbows spread out at shoulder height, ending hands beside temples and forearms upright.",
+      "Reverse to arms extended.",
+      "No leaning, feet planted and anchor identical."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/band-face-pull/",
+    "id": "trainai-band-face-pull"
+  },
+  "glute-bridge": {
+    "name": "Glute bridge",
+    "name_ru": null,
+    "file": "gifs/glute-bridge.gif",
+    "instructions": [
+      "Supine glute bridge.",
+      "Lie on the back with knees bent, both soles planted hip-width apart near the hips, arms on floor beside the body.",
+      "Smoothly raise the hips until shoulders, hips and knees form a straight diagonal; lower the pelvis to the start.",
+      "Keep shoulders, head, arms and both feet fixed against the same invisible floor plane.",
+      "No back overextension.",
+      "Move through one lift and lower, not a sit-up."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/glute-bridge/",
+    "id": "trainai-glute-bridge"
+  },
+  "doorway-chest": {
+    "name": "Doorway chest stretch",
+    "name_ru": null,
+    "file": "gifs/doorway-chest.gif",
+    "instructions": [
+      "Stand in a doorway with forearms resting on the frame and elbows slightly below shoulder height.",
+      "Step forward gently until you feel a comfortable stretch across the chest.",
+      "Keep ribs down and ease out without bouncing."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/doorway-chest-stretch/",
+    "id": "trainai-doorway-chest-stretch"
+  },
+  "db-row": {
+    "name": "Bench-supported one-arm dumbbell row",
+    "name_ru": null,
+    "file": "gifs/db-row.gif",
+    "instructions": [
+      "Support one palm and same-side knee on a flat bench, other foot planted on floor.",
+      "With neutral back, pull a dumbbell in the free hand from beneath shoulder toward that hip, elbow close to ribs; lower to straight arm.",
+      "Trunk stays still, no twisting or shrugging."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/bench-supported-one-arm-dumbbell-row/",
+    "id": "trainai-bench-supported-one-arm-dumbbell-row"
+  },
+  "prone-y": {
+    "name": "Prone Y raise",
+    "name_ru": null,
+    "file": "gifs/prone-y.gif",
+    "instructions": [
+      "Prone Y raise.",
+      "Lie flat face down, straight legs grounded.",
+      "Both arms extend overhead diagonally in a fixed Y, thumbs upward.",
+      "Lift the straight arms only a small distance off the floor, then hold the endpoint.",
+      "Arms stay in the same overhead Y direction, never sweep backward into a T.",
+      "Chest and pelvis stay grounded, neck neutral."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/prone-y-raise/",
+    "id": "trainai-prone-y-raise"
+  },
+  "prone-t": {
+    "name": "Prone T raise",
+    "name_ru": null,
+    "file": "gifs/prone-t.gif",
+    "instructions": [
+      "Lie face down with legs extended and arms straight outward at shoulder height forming a T, thumbs up.",
+      "Lift both straight arms a small distance away from floor by squeezing shoulder blades together, then lower.",
+      "Torso and legs remain supported, neck neutral."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/prone-t-raise/",
+    "id": "trainai-prone-t-raise"
+  },
+  "dead-bug": {
+    "name": "Dead bug",
+    "name_ru": null,
+    "file": "gifs/dead-bug.gif",
+    "instructions": [
+      "Lie on your back with arms pointing upward and hips and knees bent.",
+      "Brace gently and extend one leg while reaching the opposite arm overhead, stopping before your lower back arches.",
+      "Return to the start and alternate sides."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/dead-bug/",
+    "id": "trainai-dead-bug"
+  },
+  "farmer-carry": {
+    "name": "Farmer carry",
+    "name_ru": null,
+    "file": "gifs/farmer-carry.gif",
+    "instructions": [
+      "Walk with one dumbbell hanging from EACH hand, elbows long, shoulders level, torso tall.",
+      "Alternate normal walking steps, both weights stable close to sides."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/farmer-carry/",
+    "id": "trainai-farmer-carry"
+  },
+  "split-squat": {
+    "name": "Split squat",
+    "name_ru": null,
+    "file": "gifs/split-squat.gif",
+    "instructions": [
+      "Stationary split squat, hands on hips.",
+      "Start upright in a staggered stance, front foot fully planted, rear heel raised on rear toes.",
+      "Lower the torso straight down by bending both knees, rear knee approaching but not hitting the floor.",
+      "Front knee tracks toes.",
+      "Extend both knees to return.",
+      "Both feet remain in their original positions throughout; this is not a stepping lunge.",
+      "Keep torso controlled and neutral."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/split-squat/",
+    "id": "trainai-split-squat"
+  },
+  "single-leg-bridge": {
+    "name": "Single-leg glute bridge",
+    "name_ru": null,
+    "file": "gifs/single-leg-bridge.gif",
+    "instructions": [
+      "Lie on back with one knee bent and its foot flat; other leg extended diagonally upward.",
+      "Press through the planted foot to lift hips until shoulders, hips and supporting knee align, then lower hips.",
+      "Keep the raised leg extended and pelvis level.",
+      "Head and shoulders remain resting on invisible floor."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/single-leg-glute-bridge/",
+    "id": "trainai-single-leg-glute-bridge"
+  },
+  "forearm-plank": {
+    "name": "Forearm plank",
+    "name_ru": null,
+    "file": "gifs/forearm-plank.gif",
+    "instructions": [
+      "Begin on forearms and knees, elbows beneath shoulders.",
+      "Extend both legs to a forearm plank on toes, body in one straight line from head to heels.",
+      "Hold still, then gently return knees to floor.",
+      "Forearms remain down; this is not a push-up."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/forearm-plank/",
+    "id": "trainai-forearm-plank"
+  },
+  "lateral-band-walk": {
+    "name": "Lateral band walk",
+    "name_ru": null,
+    "file": "gifs/lateral-band-walk.gif",
+    "instructions": [
+      "Place a mini-band around the legs as shown and adopt a shallow squat.",
+      "Take a small step sideways, then bring the trailing foot closer without letting the band go slack.",
+      "Keep knees tracking the toes and repeat in both directions."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/lateral-band-walk/",
+    "id": "trainai-lateral-band-walk"
+  },
+  "cat-cow": {
+    "name": "Cat-cow",
+    "name_ru": null,
+    "file": "gifs/cat-cow.gif",
+    "instructions": [
+      "On hands and knees, hands under shoulders and knees under hips.",
+      "Gently round upper back and tuck chin for cat, then smoothly extend spine and lift gaze slightly for cow.",
+      "Elbows straight, palms and knees remain fixed at identical coordinates."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/cat-cow/",
+    "id": "trainai-cat-cow"
+  },
+  "open-book": {
+    "name": "Thoracic open book",
+    "name_ru": null,
+    "file": "gifs/open-book.gif",
+    "instructions": [
+      "Lie on left side, knees bent and stacked in front at 90 degrees, arms extended forward together at shoulder height.",
+      "Lift right arm and rotate chest open toward ceiling, bringing right arm back toward floor behind, then return to stacked hands.",
+      "Knees stay stacked and still, head follows gently.",
+      "Repeat on the other side with the same controlled range."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/thoracic-open-book/",
+    "id": "trainai-thoracic-open-book"
+  },
+  "rdl": {
+    "name": "Dumbbell Romanian deadlift",
+    "name_ru": null,
+    "file": "gifs/rdl.gif",
+    "instructions": [
+      "Stand holding two dumbbells in front of thighs, feet hip width.",
+      "With a small fixed knee bend, push hips backward and hinge torso forward as weights track close to legs toward mid-shin.",
+      "Keep back neutral.",
+      "Extend hips to stand.",
+      "Arms stay straight and knees do not turn this into a squat."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/dumbbell-romanian-deadlift/",
+    "id": "trainai-dumbbell-romanian-deadlift"
+  },
+  "band-pull-apart": {
+    "name": "Band pull-apart",
+    "name_ru": null,
+    "file": "gifs/band-pull-apart.gif",
+    "instructions": [
+      "Stand tall, arms held straight forward at shoulder height, holding an orange band between hands.",
+      "Pull hands apart horizontally until arms form a wide T and band touches upper chest, then return hands forward.",
+      "Elbows only softly bent; shoulders do not shrug.",
+      "Legs and torso stay still."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/band-pull-apart/",
+    "id": "trainai-band-pull-apart"
+  },
+  "reverse-lunge": {
+    "name": "Reverse lunge",
+    "name_ru": null,
+    "file": "gifs/reverse-lunge.gif",
+    "instructions": [
+      "Reverse lunge, hands on hips.",
+      "Start standing with feet hip-width.",
+      "Keep the right foot planted, step the left foot backward and lower until both knees bend comfortably and the left knee is just above the floor; push through the right leg and return the left foot beside the right.",
+      "One controlled repetition on one side.",
+      "Front knee aligned with toes, neutral upright torso.",
+      "No alternating sides within this loop.",
+      "Repeat on the other side with the same controlled range."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/reverse-lunge/",
+    "id": "trainai-reverse-lunge"
+  },
+  "rowing": {
+    "name": "Rowing ergometer",
+    "file": "gifs/rowing.gif",
+    "instructions": [
+      "Secure the feet in the rowing-machine footplates and hold the handle with straight wrists.",
+      "Push through the legs, then open the hips slightly and draw the handle to the lower ribs.",
+      "Return by extending the arms, hinging forward, then bending the knees."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/rowing-ergometer/",
+    "id": "trainai-rowing-ergometer"
+  },
+  "run": {
+    "name": "Run",
+    "file": "gifs/run.gif",
+    "instructions": [
+      "Run on a clear, suitable surface with an upright, relaxed posture.",
+      "Alternate strides with the opposite arm swinging forward.",
+      "Keep the steps controlled and use a pace suited to your current ability."
+    ],
+    "credit": "https://www.trainaiapp.com/exercises/run/",
+    "id": "trainai-run"
+  }
+}

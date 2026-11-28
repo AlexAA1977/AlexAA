@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>План: сколиоз ~12° · бег + гребля</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #eef2ef;
+      --bg-deep: #e0e7e3;
+      --ink: #16201c;
+      --muted: #55635c;
+      --line: #c5d0ca;
+      --panel: #f7faf8;
+      --accent: #0f6b5c;
+      --accent-soft: #d5ebe5;
+      --warn: #8a4b1f;
+      --radius: 14px;
+      --shadow: 0 1px 0 rgba(28,36,33,.06);
+      --font: "DM Sans", system-ui, sans-serif;
+      --display: "Fraunces", Georgia, serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 500px at 10% -10%, #d9ece7 0%, transparent 55%),
+        radial-gradient(900px 400px at 100% 0%, #efe4d0 0%, transparent 50%),
+        var(--bg);
+      line-height: 1.45;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 80px; }
+    header {
+      padding: 18px 0 28px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 22px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+    h1 {
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: clamp(1.7rem, 3.5vw, 2.35rem);
+      line-height: 1.15;
+      margin: 0 0 10px;
+      max-width: 16ch;
+    }
+    .lede {
+      margin: 0;
+      color: var(--muted);
+      max-width: 52ch;
+      font-size: 1.02rem;
+    }
+    .chips {
+      display: flex; flex-wrap: wrap; gap: 8px;
+      margin-top: 16px;
+    }
+    .chip {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid #b7d7cf;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    nav.days {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 8px;
+      margin: 22px 0 8px;
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: color-mix(in srgb, var(--bg) 88%, white);
+      backdrop-filter: blur(8px);
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    nav.days a {
+      text-decoration: none;
+      text-align: center;
+      color: var(--ink);
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 4px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    nav.days a span {
+      display: block;
+      color: var(--muted);
+      font-weight: 500;
+      font-size: 11px;
+      margin-top: 2px;
+    }
+    nav.days a:hover { border-color: var(--accent); color: var(--accent); }
+    section.day {
+      margin-top: 28px;
+      padding-top: 8px;
+      scroll-margin-top: 72px;
+    }
+    .day-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .day-head h2 {
+      font-family: var(--display);
+      font-size: 1.45rem;
+      margin: 0;
+      font-weight: 600;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .note {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+    .block-title {
+      margin: 18px 0 10px;
+      font-size: 13px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+    .card img {
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      background: #ddd6c8;
+      display: block;
+    }
+    .card .body { padding: 12px 12px 14px; flex: 1; display: flex; flex-direction: column; gap: 6px; }
+    .card h3 {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 650;
+      letter-spacing: -.01em;
+    }
+    .dose {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .cue {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .session {
+      border: 1px dashed #b9b09f;
+      border-radius: var(--radius);
+      padding: 14px;
+      background: color-mix(in srgb, var(--bg-deep) 55%, white);
+      margin-bottom: 8px;
+    }
+    .session strong { color: var(--ink); }
+    .session p { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 12px;
+    }
+    footer a { color: var(--accent); }
+    .warn {
+      border-left: 3px solid var(--warn);
+      padding-left: 12px;
+      margin-top: 10px;
+      color: var(--warn);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      nav.days { grid-template-columns: repeat(4, 1fr); }
+      h1 { max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="eyebrow">Неврология · реабилитация · дома / зал</p>
+      <h1>План тренировок со сколиозом ~12°</h1>
+      <p class="lede">Бег + гребной станок + мышечный корсет. Цель — стабильность и меньше боли между лопатками, а не «выпрямить угол до нуля».</p>
+      <div class="chips">
+        <span class="chip">4–5 дней / нед</span>
+        <span class="chip">Гребля + бег</span>
+        <span class="chip">Без скруток с весом</span>
+      </div>
+    </header>
+
+    <nav class="days" aria-label="Дни недели">
+      <a href="#mon">Пн<span>гребля</span></a>
+      <a href="#tue">Вт<span>бег</span></a>
+      <a href="#wed">Ср<span>отдых</span></a>
+      <a href="#thu">Чт<span>техника</span></a>
+      <a href="#fri">Пт<span>бег+</span></a>
+      <a href="#sat">Сб<span>длинная</span></a>
+      <a href="#sun">Вс<span>отдых</span></a>
+    </nav>
+
+    <section class="day" id="mon">
+      <div class="day-head">
+        <h2>Понедельник — гребля + корсет</h2>
+        <div class="meta">50–60 мин</div>
+      </div>
+      <div class="note">Разминка 8 мин: суставы + 3–4 мин очень лёгкой гребли (22–24 spm).</div>
+
+      <div class="block-title">Кардио</div>
+      <div class="grid">
+        <article class="card">
+          <img src="gifs/rowing.gif" alt="Гребной станок" loading="lazy" />
+          <div class="body">
+            <h3>Гребля</h3>
+            <div class="dose">20–25 мин · RPE 5–6 · 24–26 spm</div>
+            <p class="cue">5 мин разгон → 12–15 мин ровно → 3 мин легко. Спина нейтральная, тяга локтями к рёбрам.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="block-title">Сила · 2–3 круга</div>
+      <div class="grid">
+        <article class="card">
+          <img src="gifs/bird-dog.gif" alt="Bird-dog" loading="lazy" />
+          <div class="body">
+            <h3>Bird-dog</h3>
+            <div class="dose">8 / сторону</div>
+            <p class="cue">Таз не крутить. Рука и нога — одна линия, взгляд в пол.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="gifs/side-plank.gif" alt="Боковая планка" loading="lazy" />
+          <div class="body">
+            <h3>Side plank</h3>
+            <div class="dose">20–30 сек / сторону</div>
+            <p class="cue">При перекосе чуть дольше на более слабой стороне. Тело — прямая линия.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="gifs/hip-hinge.gif" alt="Тазобедренный шарнир" loading="lazy" />
+          <div class="body">
+            <h3>Hip hinge</h3>
+            <div class="dose">10–12</div>
+            <p class="cue">Сгиб в бёдрах, спина ровная. Можно без веса или лёгкие гантели.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="gifs/face-pull.gif" alt="Face pull" loading="lazy" />
+          <div class="body">
+            <h3>Band face pull</h3>
+            <div class="dose">12–15</div>
+            <p class="cue">Локти высоко, лопатки назад-вниз. Не пожимать плечами.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="gifs/glute-bridge.gif" alt="Ягодичный мост" loading="lazy" />
+          <div class="body">
+            <h3>Glute bridge</h3>
+            <div class="dose">12–15</div>
+            <p class="cue">Давить пятками, не переразгибать поясницу вверху.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="gifs/doorway-chest.gif" alt="Растяжка груди в дверном проёме" loading="lazy" />
+          <div class="body">
+            <h3>Doorway chest stretch</h3>
+            <div class="dose">30 сек</div>
+            <p class="cue">Открыть грудь после гребли — баланс к тяговой работе.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="day" id="tue">
+      <div class="day-head">
+        <h2>Вторник — лёгкий бег + мобилити</h2>
+        <div class="meta">40–50 мин</div>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="gifs/run.gif" alt="Бег" loading="lazy" />
+          <div class="body">
+            <h3>Бег легко</h3>
+            <div class="dose">30–40 мин · разговорный темп</div>
+            <p class="cue">Не заваливать корпус вбок. Руки симметрично.</p>
+          </div>
+        </article>
+      </div>
+      <div class="block-title">После бега · 8–10 мин</div>
+      <div class="grid">
+        <article class="card">
+          <img src="gifs/cat-cow.gif" alt="Кошка-корова" loading="lazy" />
+          <div class="body">
+            <h3>Cat-cow</h3>
+            <div class="dose">8–10 медленных циклов</div>
+            <p class="cue">Дышать в рёбра, без рывков.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="gifs/open-book.gif" alt="Thoracic open book" loading="lazy" />
+          <div class="body">
+            <h3>Thoracic open book</h3>
+            <div class="dose">8 / сторону</div>
+            <p class="cue">Ротация грудного отдела лёжа. Таз не уезжает назад.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="gifs/doorway-chest.gif" alt="Растяжка груди" loading="lazy" />
+          <div class="body">
+            <h3>Растяжка грудных</h3>
+            <div class="dose">2 × 30 сек</div>
+            <p class="cue">После бега снять «сжатие» передней цепи.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="day" id="wed">
+      <div class="day-head">
+        <h2>Среда — восстановление</h2>
+        <div class="meta">30–40 мин опционально</div>
+      </div>
+      <div class="session">
+        <strong>Ходьба</strong>
+        <p>Спокойный темп, без интервалов. Если тело свежее — можно заменить на лёгкую мобилити из вторника (cat-cow + open book).</p>
+      </div>
+    </section>
+
+    <section class="day" id="thu">
+      <div class="day-head">
+        <h2>Четверг — гребля техника + лопатки</h2>
+        <div class="meta">45–55 мин</div>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="gifs/rowing.gif" alt="Гребля интервалами" loading="lazy" />
+          <div class="body">
+            <h3>Гребля · интервалы</h3>
+            <div class="dose">6 × (2 мин средне / 1 мин легко)</div>
+            <p class="cue">spm 24–26. Ровные плечи, одинаковый захват обеими руками.</p>
+          </div>
+        </article>
+      </div>
+      <div class="block-title">Сила · лопатки / кор</div>
+      <div class="grid">
+        <article class="card">
+          <img src="gifs/db-row.gif" alt="Тяга гантели" loading="lazy" />
+          <div class="body">
+            <h3>Тяга гантели с опорой</h3>
+            <div class="dose">10–12 / руку</div>
+            <p class="cue">Локоть к бедру, без вращения корпуса.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="gifs/prone-y.gif" alt="Prone Y raise" loading="lazy" />
+          <div class="body">
+            <h3>Prone Y</h3>
+            <div class="dose">8</div>
+            <p class="cue">Большие пальцы вверх, лопатки к задним карманам.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="gifs/prone-t.gif" alt="Prone T raise" loading="lazy" />
+          <div class="body">
+            <h3>Prone T</h3>
+            <div class="dose">8</div>
+            <p class="cue">Руки в стороны, не пожимать шеей.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="gifs/dead-bug.gif" alt="Dead bug" loading="lazy" />
+          <div class="body">
+            <h3>Dead bug</h3>
+            <div class="dose">8 / сторону</div>
+            <p class="cue">Поясница прижата к полу на всём движении.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="gifs/band-pull-apart.gif" alt="Band pull-apart" loading="lazy" />
+          <div class="body">
+            <h3>Band pull-apart</h3>
+            <div class="dose">12–15 · вместо wall angel</div>
+            <p class="cue">Развести ленту в «Т», лопатки вместе.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="gifs/farmer-carry.gif" alt="Farmer carry" loading="lazy" />
+          <div class="body">
+            <h3>Farmer carry</h3>
+            <div class="dose">2 × 20–30 м</div>
+            <p class="cue">Корпус строго вертикально, без наклона к одной стороне.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="day" id="fri">
+      <div class="day-head">
+        <h2>Пятница — бег + низ</h2>
+        <div class="meta">45–55 мин</div>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="gifs/run.gif" alt="Бег с ускорениями" loading="lazy" />
+          <div class="body">
+            <h3>Бег</h3>
+            <div class="dose">35–45 мин</div>
+            <p class="cue">10 мин легко → 4–6×(1 мин чуть быстрее / 2 мин легко) → 5–8 мин легко. Если восстанавливаетесь — только ровный темп.</p>
+          </div>
+        </article>
+      </div>
+      <div class="block-title">После · ягодицы и кор</div>
+      <div class="grid">
+        <article class="card">
+          <img src="gifs/split-squat.gif" alt="Split squat" loading="lazy" />
+          <div class="body">
+            <h3>Split squat</h3>
+            <div class="dose">8 / нога</div>
+            <p class="cue">Колено над стопой, корпус чуть наклонён вперёд от бёдер.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="gifs/single-leg-bridge.gif" alt="Одноногий мост" loading="lazy" />
+          <div class="body">
+            <h3>Single-leg glute bridge</h3>
+            <div class="dose">8 / нога</div>
+            <p class="cue">Таз не заваливать вбок.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="gifs/forearm-plank.gif" alt="Планка" loading="lazy" />
+          <div class="body">
+            <h3>Forearm plank</h3>
+            <div class="dose">3 × 20–40 сек</div>
+            <p class="cue">Не провисать в пояснице, смотреть в пол между кистями.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="gifs/lateral-band-walk.gif" alt="Боковая ходьба с лентой" loading="lazy" />
+          <div class="body">
+            <h3>Lateral band walk</h3>
+            <div class="dose">10 шагов / сторону</div>
+            <p class="cue">Полуприсед, колени наружу, шаги короткие.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="day" id="sat">
+      <div class="day-head">
+        <h2>Суббота — одна длинная сессия</h2>
+        <div class="meta">45–70 мин · выбрать одно</div>
+      </div>
+      <div class="note">Не делайте в одну неделю и тяжёлый длинный бег, и длинную греблю. Чередуйте по неделям.</div>
+      <div class="grid">
+        <article class="card">
+          <img src="gifs/rowing.gif" alt="Длинная гребля" loading="lazy" />
+          <div class="body">
+            <h3>Вариант A · гребля</h3>
+            <div class="dose">40–55 мин · RPE 5/10</div>
+            <p class="cue">Каждые 10 мин — 30 сек очень легко.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="gifs/run.gif" alt="Длинный бег" loading="lazy" />
+          <div class="body">
+            <h3>Вариант B · бег</h3>
+            <div class="dose">50–70 мин · разговорный</div>
+            <p class="cue">Ровный темп без ускорений.</p>
+          </div>
+        </article>
+      </div>
+      <div class="block-title">Опционально · лёгкий hinge</div>
+      <div class="grid">
+        <article class="card">
+          <img src="gifs/rdl.gif" alt="Румынская тяга с гантелями" loading="lazy" />
+          <div class="body">
+            <h3>Dumbbell RDL</h3>
+            <div class="dose">2 × 8–10 · лёгкий вес</div>
+            <p class="cue">Только если спина свежая. Иначе пропустите.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="day" id="sun">
+      <div class="day-head">
+        <h2>Воскресенье — полный отдых</h2>
+        <div class="meta">или лёгкая ходьба</div>
+      </div>
+      <div class="session">
+        <strong>Стоп-сигналы</strong>
+        <p>Боль 5+/10 во время или после — убрать интервалы. Онемение в руке/ноге, слабость, ночная боль — пауза и к неврологу (МРТ шеи/поясницы по рекомендации рентгена).</p>
+        <p class="warn">Первые 2 недели держите объём на −20–30%. После пневмонии не геройствуйте с одышкой.</p>
+      </div>
+    </section>
+
+    <footer>
+      Демо-GIF: TrainAI (branding сохранён). План — образовательный, не замена очной консультации невролога/реабилитолога.
+      Источник анимаций: <a href="https://www.trainaiapp.com/exercise-media/" rel="noopener">trainaiapp.com</a>
+    </footer>
+  </div>
+</body>
+</html>
